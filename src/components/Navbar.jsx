@@ -13,7 +13,7 @@ export default function Navbar() {
 
   return (
     <nav
-      className="w-full relative"
+      className="w-full relative m-nav"
       style={{ backgroundColor: '#F5F0E8', padding: '18px 40px', display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}
     >
       {/* Logo */}

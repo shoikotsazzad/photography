@@ -30,10 +30,10 @@ export default function ContactMe() {
   const labelStyle = { display: 'block', fontSize: '12px', marginBottom: '6px', fontFamily: sans, color: '#3D2B1F' }
 
   return (
-    <main>
+    <main className="m-page">
 
       {/* ── Centered intro ── */}
-      <section style={{ backgroundColor: 'white', padding: '80px 40px', textAlign: 'center' }}>
+      <section className="m-section" style={{ backgroundColor: 'white', padding: '80px 40px', textAlign: 'center' }}>
         <p style={eyebrow}>SO YOU'VE DECIDED TO CELEBRATE, BUT</p>
         <h1 style={{ fontFamily: serif, fontStyle: 'italic', fontSize: '2.5rem', color: gold, lineHeight: 1.2, marginBottom: '16px' }}>
           What does your perfect wedding look like?
@@ -54,19 +54,19 @@ export default function ContactMe() {
       </section>
 
       {/* ── From the gallery ── */}
-      <section style={{ backgroundColor: cream, padding: '80px 40px' }}>
+      <section className="m-section" style={{ backgroundColor: cream, padding: '80px 40px' }}>
         <div style={{ maxWidth: '880px', margin: '0 auto' }}>
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end', marginBottom: '12px' }}>
-            <p style={{ fontFamily: script, fontSize: '2.2rem', color: dark }}>from the gallery</p>
+            <p className="m-feature-title" style={{ fontFamily: script, fontSize: '2.2rem', color: dark }}>from the gallery</p>
             <Link to="/about" style={{ fontFamily: sans, fontSize: '10px', letterSpacing: '0.15em', color: dark, textDecoration: 'none', textTransform: 'uppercase' }}>VIEW ALL WORK</Link>
           </div>
           <hr style={{ ...hr, margin: '0 0 24px', maxWidth: '100%' }} />
           {/* Featured card */}
-          <div style={{ display: 'flex', backgroundColor: '#EDEAD8', overflow: 'hidden' }}>
-            <div style={{ flex: '0 0 44%', overflow: 'hidden', minHeight: '340px' }}>
+          <div className="m-feature" style={{ display: 'flex', backgroundColor: '#EDEAD8', overflow: 'hidden' }}>
+            <div className="m-feature-media m-media" style={{ flex: '0 0 44%', overflow: 'hidden', minHeight: '340px' }}>
               <img src="/54-Medium-1.jpg" alt="featured wedding" style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'center center', display: 'block' }} />
             </div>
-            <div style={{ flex: 1, padding: '48px', display: 'flex', flexDirection: 'column', justifyContent: 'center' }}>
+            <div className="m-feature-text" style={{ flex: 1, padding: '48px', display: 'flex', flexDirection: 'column', justifyContent: 'center' }}>
               <p style={{ fontFamily: sans, fontSize: '10px', letterSpacing: '0.15em', textTransform: 'uppercase', color: gold, marginBottom: '12px' }}>WEDDING</p>
               <h3 style={{ fontFamily: serif, fontStyle: 'italic', fontSize: '1.8rem', color: dark, lineHeight: 1.3, marginBottom: '20px' }}>
                 A Romantic Garden Wedding in Gulshan, Dhaka
@@ -81,7 +81,7 @@ export default function ContactMe() {
       </section>
 
       {/* ── Contact Form ── */}
-      <section id="contact-form" style={{ backgroundColor: 'white', padding: '80px 40px 80px' }}>
+      <section id="contact-form" className="m-section" style={{ backgroundColor: 'white', padding: '80px 40px 80px' }}>
         <div style={{ maxWidth: '560px', margin: '0 auto' }}>
           {/* Header with Tanvir photo */}
           <div style={{ display: 'flex', alignItems: 'center', gap: '20px', marginBottom: '32px', justifyContent: 'center' }}>
@@ -94,7 +94,7 @@ export default function ContactMe() {
             </div>
           </div>
 
-          <form onSubmit={handleSubmit} style={{ display: 'flex', flexDirection: 'column', gap: '20px' }}>
+          <form onSubmit={handleSubmit} className="m-form" style={{ display: 'flex', flexDirection: 'column', gap: '20px' }}>
             <div>
               <label style={labelStyle}>What's your name?*</label>
               <input type="text" name="name" placeholder="Mine is Tanvir!" value={form.name} onChange={handleChange} style={inputStyle} required />

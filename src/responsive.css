@@ -1,0 +1,258 @@
+/*
+ * Phone and tablet layout only. Nothing here applies above 1024px, so the
+ * desktop design stays exactly as written in the components.
+ * !important is required because the components style themselves inline.
+ */
+
+/* ═══════════ Tablet and phone (up to 1024px) ═══════════ */
+@media (max-width: 1024px) {
+  .m-hide { display: none !important; }
+
+  /* Shared */
+  .m-nav { padding: 16px 32px !important; }
+
+  .m-section { padding: 52px 32px !important; }
+
+  .m-page h1 { font-size: 2rem !important; line-height: 1.22 !important; }
+  .m-page h2 { font-size: 1.75rem !important; line-height: 1.25 !important; }
+  .m-page h3 { font-size: 1.4rem !important; line-height: 1.3 !important; }
+  /* Not !important: only fills in for text with no line height of its own */
+  .m-page p { line-height: 1.5; }
+  .m-page button {
+    padding: 13px 26px !important;
+    border-radius: 999px;
+    line-height: 1.5;
+    max-width: 100%;
+  }
+
+  /* An image that fills its column instead of setting the column's height */
+  .m-media { position: relative; }
+  .m-media img { position: absolute; inset: 0; }
+
+  /* Hero: one photo and the text */
+  .m-hero { height: 400px !important; background-color: #fff !important; }
+  .m-hero-left { flex: 0 0 56% !important; }
+  .m-hero-card {
+    margin-left: 0 !important;
+    padding: 32px !important;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+  }
+  .m-hero-card hr { width: 100%; }
+  .m-hero-right { flex: 0 0 44% !important; }
+  .m-hero-right img { object-position: center 20% !important; }
+
+  /* Skip the stiff traditions */
+  .m-skip { height: auto !important; }
+  .m-skip-media { flex: 0 0 42% !important; height: auto !important; }
+  .m-skip-text { padding: 36px 32px !important; }
+  .m-skip-text p:not(:first-child) { margin-bottom: 12px !important; }
+  .m-skip-text a { margin-top: 8px; }
+
+  /* Gold banners */
+  .m-banner { padding: 40px 32px !important; }
+  .m-banner p { font-size: 1.4rem !important; line-height: 1.5 !important; }
+  .m-banner span { font-size: 1.6rem !important; }
+
+  /* About */
+  .m-about { padding: 52px 32px 28px !important; gap: 32px; }
+  .m-about-portrait-col { flex: 0 0 auto !important; padding-right: 0 !important; }
+  .m-about-portrait { width: 220px !important; height: 220px !important; }
+  .m-about-text { padding: 0 !important; }
+
+  /* Testimonial card */
+  .m-testimonial { padding: 12px 32px 52px !important; }
+  .m-testimonial-card {
+    padding: 36px 32px !important;
+    border-radius: 14px;
+    box-shadow: 0 8px 28px rgba(43, 33, 24, 0.07);
+  }
+  .m-testimonial-card blockquote { font-size: 1.1rem !important; line-height: 1.6 !important; }
+
+  /* Five photos in a small row */
+  .m-rail { gap: 10px; padding: 0 32px 8px; background-color: #F5F0E8; }
+  .m-rail-item { border-radius: 12px; }
+
+  /* What would you do? */
+  .m-vibe-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    max-width: 720px;
+    margin: 0 auto 28px !important;
+    line-height: 1.6 !important;
+  }
+  .m-vibe-list p {
+    background-color: #fff;
+    border-radius: 12px;
+    padding: 14px 16px;
+    text-align: left;
+  }
+
+  /* Everyone says that: two photos with the card overlapping them */
+  .m-everyone {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    max-width: 680px !important;
+  }
+  .m-ev-left, .m-ev-right {
+    width: auto !important;
+    height: 240px !important;
+    margin-top: 0 !important;
+    border-radius: 14px;
+    grid-row: 1;
+  }
+  .m-ev-left { grid-column: 1; }
+  .m-ev-right { grid-column: 2; }
+  .m-ev-card {
+    grid-row: 2;
+    grid-column: 1 / -1;
+    width: auto !important;
+    margin: -44px 28px 0 !important;
+    padding: 32px !important;
+    border-radius: 14px;
+    box-shadow: 0 8px 28px rgba(43, 33, 24, 0.08);
+  }
+
+  /* Wedding vision photo */
+  .m-vision-photo { margin-top: 32px !important; border-radius: 14px; }
+  .m-vision-photo img { height: 260px !important; }
+
+  /* From the gallery */
+  .m-feature { border-radius: 14px; }
+  .m-feature-title { font-size: 1.9rem !important; }
+  .m-feature-media { flex: 0 0 40% !important; min-height: 280px !important; }
+  .m-feature-text { padding: 32px !important; }
+  .m-feature-text p:last-of-type { margin-bottom: 20px !important; }
+  .m-feature-text button { align-self: flex-start; }
+
+  /* Contact form */
+  .m-form { gap: 16px !important; }
+  .m-form input, .m-form textarea { border-radius: 10px; }
+
+  /* About page */
+  .m-photo-grid { align-self: center; }
+  .m-photo-grid > div { aspect-ratio: 4 / 3 !important; border-radius: 12px; }
+  .m-values {
+    grid-template-columns: 1fr 1fr !important;
+    gap: 16px !important;
+  }
+  .m-values > div { border-radius: 14px; }
+  .m-values img { height: 240px !important; }
+  .m-values-card { grid-column: 1 / -1; order: 3; }
+  .m-values-card > div {
+    padding: 24px !important;
+    background-color: #fff;
+    border-radius: 14px;
+    box-shadow: 0 8px 28px rgba(43, 33, 24, 0.07);
+  }
+  .m-facts { gap: 28px !important; }
+  .m-facts-photo { border-radius: 14px; }
+  .m-facts-photo img { height: 260px !important; }
+
+  /* Footer: handle, links, contact details, socials */
+  .m-footer-handle {
+    padding: 28px 20px 0 !important;
+    font-size: 1.6rem !important;
+    line-height: 1.2 !important;
+  }
+  .m-footer-bottom {
+    grid-template-columns: 1fr !important;
+    gap: 12px !important;
+    padding: 12px 20px 24px !important;
+    border-top: 0 !important;
+  }
+  .m-footer-links {
+    flex-direction: row !important;
+    justify-content: center;
+    gap: 4px 12px !important;
+    flex-wrap: wrap;
+  }
+  .m-footer-links a { padding: 6px; }
+  .m-footer-info { gap: 6px !important; }
+  .m-footer-info p { margin-top: 0 !important; line-height: 1.5; }
+  .m-footer-info > div { margin-top: 6px !important; }
+}
+
+/* ═══════════ Phone only (up to 767px) ═══════════ */
+@media (max-width: 767px) {
+  .m-nav { padding: 14px 20px !important; }
+  .m-nav > a { font-size: 1.4rem !important; }
+
+  .m-section { padding: 40px 20px !important; }
+
+  .m-page h1 { font-size: 1.6rem !important; }
+  .m-page h2 { font-size: 1.5rem !important; }
+  .m-page h3 { font-size: 1.3rem !important; }
+  .m-page button { padding: 13px 22px !important; }
+
+  /* Hero: photo on top, text below */
+  .m-hero { flex-direction: column; height: auto !important; }
+  .m-hero-right {
+    order: -1;
+    flex: none !important;
+    height: min(88vw, 380px);
+  }
+  .m-hero-left { flex: none !important; }
+  .m-hero-card { padding: 28px 20px 32px !important; }
+
+  /* Skip the stiff traditions */
+  .m-skip { flex-direction: column; }
+  .m-skip-media { flex: none !important; height: 220px !important; }
+  .m-skip-text { flex: none !important; padding: 32px 20px 36px !important; }
+
+  /* Gold banners */
+  .m-banner { padding: 32px 20px !important; }
+  .m-banner p { font-size: 1.15rem !important; }
+  .m-banner span { font-size: 1.35rem !important; }
+
+  /* About */
+  .m-about { flex-direction: column; padding: 40px 20px 20px !important; gap: 20px; }
+  .m-about-portrait-col { flex: none !important; }
+  .m-about-portrait { width: 150px !important; height: 150px !important; }
+  .m-about-text { flex: none !important; }
+
+  /* Testimonial card */
+  .m-testimonial { padding: 8px 20px 40px !important; }
+  .m-testimonial-card { padding: 28px 22px !important; }
+  .m-testimonial-card blockquote { font-size: 1rem !important; }
+
+  /* Five photos become a swipeable row */
+  .m-rail {
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-padding: 0 20px;
+    padding: 0 20px 8px;
+    scrollbar-width: none;
+  }
+  .m-rail::-webkit-scrollbar { display: none; }
+  .m-rail-item { flex: 0 0 140px !important; scroll-snap-align: start; }
+
+  /* What would you do? */
+  .m-vibe-list { grid-template-columns: 1fr; gap: 10px; }
+
+  /* Everyone says that */
+  .m-everyone { gap: 8px; }
+  .m-ev-left, .m-ev-right { height: 150px !important; }
+  .m-ev-card { margin: -28px 12px 0 !important; padding: 24px 20px !important; }
+
+  /* Wedding vision photo */
+  .m-vision-photo img { height: 190px !important; }
+
+  /* From the gallery */
+  .m-feature { flex-direction: column; }
+  .m-feature-title { font-size: 1.7rem !important; }
+  .m-feature-media { flex: none !important; min-height: 0 !important; height: 200px; }
+  .m-feature-text { flex: none !important; padding: 24px 20px !important; }
+
+  /* Contact form: 16px stops iOS zooming in when a field is tapped */
+  .m-form input, .m-form textarea { font-size: 16px !important; }
+
+  /* About page */
+  .m-values { gap: 10px !important; }
+  .m-values img { height: 170px !important; }
+  .m-facts-photo img { height: 190px !important; }
+}

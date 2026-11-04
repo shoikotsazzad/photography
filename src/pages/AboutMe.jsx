@@ -15,9 +15,9 @@ const sans  = 'Lato, sans-serif'
 
 export default function AboutMe() {
   return (
-    <main>
+    <main className="m-page">
       {/* ── Hero: Hey I'm Tanvir ── */}
-      <section className="grid grid-cols-1 md:grid-cols-2 gap-0 max-w-6xl mx-auto py-16 px-8">
+      <section className="grid grid-cols-1 md:grid-cols-2 gap-0 max-w-6xl mx-auto py-16 px-8 m-section">
         <div className="flex flex-col justify-center pr-0 md:pr-12">
           <h1 className="text-4xl md:text-5xl mb-2" style={{ fontFamily: serif, color: dark, fontWeight: 500 }}>
             HEY! I'M <span style={{ color: gold }}>TANVIR</span>
@@ -40,7 +40,7 @@ export default function AboutMe() {
         </div>
 
         {/* Photo grid 2×2 */}
-        <div className="grid grid-cols-2 gap-2 mt-8 md:mt-0">
+        <div className="grid grid-cols-2 gap-2 mt-8 md:mt-0 m-photo-grid">
           {photoGrid.map((src, i) => (
             <div key={i} className="overflow-hidden" style={{ aspectRatio: '1' }}>
               <img src={src} alt="wedding" className="w-full h-full object-cover" style={{ objectPosition: 'center center' }} />
@@ -50,7 +50,7 @@ export default function AboutMe() {
       </section>
 
       {/* ── Values Section ── */}
-      <section className="py-16 px-8 grid grid-cols-1 md:grid-cols-3 gap-12 items-center max-w-5xl mx-auto">
+      <section className="py-16 px-8 grid grid-cols-1 md:grid-cols-3 gap-12 items-center max-w-5xl mx-auto m-section m-values">
         <div className="overflow-hidden">
           <img
             src="/Tanvir_Rahman.png"
@@ -59,7 +59,7 @@ export default function AboutMe() {
           />
         </div>
 
-        <div>
+        <div className="m-values-card">
           <div className="border p-8" style={{ borderColor: gold }}>
             <p className="text-sm mb-4 leading-relaxed" style={{ color: '#5A4035', fontFamily: sans }}>
               This is a welcoming studio and a safe space for everyone
@@ -90,14 +90,14 @@ export default function AboutMe() {
       </section>
 
       {/* ── Big Quote ── */}
-      <section className="py-12 px-8 text-center max-w-4xl mx-auto">
+      <section className="py-12 px-8 text-center max-w-4xl mx-auto m-section">
         <p className="text-lg md:text-2xl leading-relaxed italic" style={{ fontFamily: serif, color: gold }}>
           Your wedding day is one of the most important days of your life — I think it's pretty important to find a photographer you truly connect with.
         </p>
       </section>
 
       {/* ── Fun Facts ── */}
-      <section className="py-16 px-8 grid grid-cols-1 md:grid-cols-2 gap-12 items-center max-w-5xl mx-auto">
+      <section className="py-16 px-8 grid grid-cols-1 md:grid-cols-2 gap-12 items-center max-w-5xl mx-auto m-section m-facts">
         <div>
           <p className="text-sm leading-relaxed mb-3" style={{ color: '#5A4035', fontFamily: sans }}>
             50% obsessive storyteller and 50% chai enthusiast who will gladly spend an extra hour finding the perfect golden-hour light.
@@ -115,7 +115,7 @@ export default function AboutMe() {
             My hobbies include: exploring heritage architecture, collecting vintage cameras, and watching the sun set over the Buriganga river.
           </p>
         </div>
-        <div className="overflow-hidden">
+        <div className="overflow-hidden m-facts-photo">
           <img
             src="/81-Medium.jpg"
             alt="wedding ceremony"
@@ -125,7 +125,7 @@ export default function AboutMe() {
       </section>
 
       {/* ── CTA ── */}
-      <section className="py-16 px-8 text-center" style={{ backgroundColor: '#EDEAD8' }}>
+      <section className="py-16 px-8 text-center m-section" style={{ backgroundColor: '#EDEAD8' }}>
         <h2 className="text-2xl md:text-3xl mb-8" style={{ fontFamily: serif, color: dark }}>
           Ready to start planning your perfect wedding?
         </h2>
