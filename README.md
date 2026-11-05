@@ -1,16 +1,29 @@
-# React + Vite
+# Tanvir Rahman Photography
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A website for a wedding and lifestyle photography studio based in Dhaka, Bangladesh. It introduces the photographer and their approach, showcases wedding photos, and gives couples a simple way to get in touch about their wedding.
 
-Currently, two official plugins are available:
+It's a responsive, multi-page front-end web app with client-side routing. It has no backend, and all content is built into the app.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Pages
 
-## React Compiler
+- **Home:** the studio's introduction, a photo gallery, client testimonials, a featured wedding story and calls to action
+- **About Me:** the photographer's background, style and values, with a photo grid
+- **Contact Me:** planning information and an enquiry form
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Features
 
-## Expanding the ESLint configuration
+- **Responsive design:** separate layouts for phones, tablets and desktops
+- **Mobile navigation:** a hamburger menu on small screens
+- **Swipeable gallery:** a touch-friendly photo row on phones
+- **Enquiry form:** collects the couple's contact details, preferred date, venue and wedding vision, with required-field checks
+- **Fast page changes:** moving between pages doesn't trigger a full reload
+- **Front-end only:** there's no server or database, so enquiry submissions aren't sent or stored yet
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Tech
+
+- **React 19:** UI components
+- **React Router 7:** client-side routing
+- **Vite 8:** dev server and production build
+- **Tailwind CSS 3:** styling, with PostCSS and Autoprefixer
+- **ESLint 9:** linting
+- **Netlify:** hosting, with a redirect rule for client-side routes
